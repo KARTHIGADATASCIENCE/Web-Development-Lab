@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <div class="nav-container">
+        <h1 class="logo">Portfolio</h1>
+          <div class="menu-toggle" id="menuToggle">
+            ☰
+        </div>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<button id="darkToggle" class="dark-toggle">Dark</button>
+
+
+
+    
+
+    <section id="home" class="home">
+        <img src="images/pd.jpg" alt="profile pic" class="profile-img">
+        <h2> Hello I'm <span> Panda </span></h2>
+        <p class="tagline"> Aspiring Data Scientist | Software Developer </p>
+    </section>
+<div class="section-divider"></div>
+    <section id="about" class="about">
+        <h2> About Me</h2>
+        <p>
+            I am passionate Learner with strong interest in software development . I enjoy building practical projects and learning new tech . 
+        
+        </p>
+        <p>
+            <strong> Education:</strong> PG in Data Science
+             <br>
+            <strong> Interests : </strong>AI, Machine Learning, Web development
+        </p>
+    </section>
+  
+        <section id="skills" class="skills">
+            <h2> Skills</h2>
+            <div class="skills-container">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JS</div>
+                <div class="skill">Python</div>
+                <div class="skill">SQL</div>
+                <div class="skill">Machine Learning </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2> Projects</h2>
+            <div class="Project-card">
+                <h3> Ai Education Tutor</h3>
+                <p> Educate Program to Tamil Medium students with audio , video and graphical representation Using Python and Flutter </p>
+                <a href="#" target="_blank">View Project</a>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2> Contact Me</h2>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your name" required>
+                <input type="email" id="email" placeholder="Your email" required>
+                <textarea id="message" placeholder="your message" required></textarea>
+                <button type="submit"> Send msg</button>
+                <p id="formaMsg"></p>
+            </form>
+        </section>
+
+        <footer> 
+            <p> 2025 K | All rights reserved</p>
+        </footer>
+
+        <script src="script.js"></script>
+</body>
+</html>

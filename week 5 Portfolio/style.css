@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    background-color: #f5f7fa; /* soft professional gray */
+    color: #1f2933;
+}
+
+:root {
+    --accent: #2563eb; /* premium blue */
+}
+
+header{
+    color: #fdfcee;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+header ul {
+    list-style: none;
+    display: flex;
+}
+
+header ul li{
+    margin-left: 20px;
+}
+
+header ul li a{
+    color:#fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition:color 0.3s ease;
+}
+
+header ul li a:hover{
+    color:rgb(255, 255, 255);
+}
+
+.home{
+    text-align: center;
+    padding: 70px 20px;
+    background: #00aad500;
+    color: white;
+}
+
+.home span {
+    font-weight: bold;
+}
+.home.tagline{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+section{
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #222;
+    border-bottom: 3px solid #127ebd;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.skills{
+    background: #222;
+    color: #fff;
+    border-radius: 8px;
+}
+.skills-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #00abd5;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: transform 0.3s ease;
+
+}
+.skill.hover{
+    transform:scale(1.05);
+}
+
+.project-card{
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.project-card h3{
+    margin-bottom: 10px;
+}
+.project-card a {
+    color: #00abd5;
+    text-decoration: none;
+    font-weight: bold;
+}
+.project-card a:hover{
+    text-decoration: underline;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea{
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form textarea{
+    resize: none;
+    height: 120px;
+}
+
+button{
+    padding: 12px;
+    background: #00abd5;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition:background 0.3s ease;
+    cursor: pointer;
+}
+button:hover{
+    background: #007b8a;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    background: black;
+    color: #fff;
+    margin-top: 30px;
+}
+
+@media (max-width:768px){
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+    header ul {
+        margin-top: 10px;
+    }
+
+    header ul li{
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}

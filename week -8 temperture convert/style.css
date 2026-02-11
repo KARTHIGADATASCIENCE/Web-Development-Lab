@@ -1,0 +1,11 @@
+.converter-box {
+    background: #f4f4f9;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: 50px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.input-group { margin-bottom: 15px; }
+input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+h2{ text-align: center; color: rgb(230, 8, 8);}
